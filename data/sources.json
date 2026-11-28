@@ -149,6 +149,11 @@
    "label": "Support Microsoft — Nettoyage et entretien de Surface",
    "desc": "Consignes du fabricant pour nettoyer les écrans et appareils Surface",
    "url": "https://support.microsoft.com/fr-fr/surface/setup/clean-and-care-for-your-surface"
+  },
+  "service-public-papiers": {
+   "label": "Service-Public.fr — Durée de conservation des papiers",
+   "desc": "Repères officiels sur les durées de conservation selon le type de document",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F19134"
   }
  },
  "articles": {
@@ -461,6 +466,10 @@
    "apple-cleaning",
    "microsoft-keyboard",
    "microsoft-surface"
+  ],
+  "74": [
+   "service-public-papiers",
+   "cnil"
   ]
  }
 }
