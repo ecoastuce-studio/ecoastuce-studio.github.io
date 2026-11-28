@@ -134,6 +134,21 @@
    "label": "INRS",
    "desc": "Prévention et ergonomie du poste de travail",
    "url": "https://www.inrs.fr"
+  },
+  "apple-cleaning": {
+   "label": "Assistance Apple — Nettoyage des produits Apple",
+   "desc": "Consignes du fabricant pour nettoyer les écrans, ordinateurs et périphériques Apple",
+   "url": "https://support.apple.com/fr-fr/103258"
+  },
+  "microsoft-keyboard": {
+   "label": "Support Microsoft — Nettoyer une souris ou un clavier",
+   "desc": "Instructions du fabricant pour ses claviers et souris",
+   "url": "https://support.microsoft.com/fr-fr/surface/accessories/mouse-keyboard/how-do-i-clean-my-microsoft-mouse-or-keyboard"
+  },
+  "microsoft-surface": {
+   "label": "Support Microsoft — Nettoyage et entretien de Surface",
+   "desc": "Consignes du fabricant pour nettoyer les écrans et appareils Surface",
+   "url": "https://support.microsoft.com/fr-fr/surface/setup/clean-and-care-for-your-surface"
   }
  },
  "articles": {
@@ -441,6 +456,11 @@
    "energie-info",
    "service-public",
    "dgccrf"
+  ],
+  "73": [
+   "apple-cleaning",
+   "microsoft-keyboard",
+   "microsoft-surface"
   ]
  }
 }
