@@ -164,6 +164,16 @@
       "label": "Royal Horticultural Society — Aider une plante d’intérieur en difficulté",
       "desc": "Conseils pour observer les problèmes de feuillage et ajuster les conditions de culture",
       "url": "https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant"
+    },
+    "ademe-linge": {
+      "label": "ADEME — Entretien du linge",
+      "desc": "Conseils pour privilégier le séchage extérieur et limiter l’humidité lors du séchage en intérieur",
+      "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement"
+    },
+    "anses-air-interieur": {
+      "label": "Anses — Agir pour améliorer la qualité de l’air intérieur",
+      "desc": "Repères sur l’aération quotidienne et l’entretien de la ventilation",
+      "url": "https://www.anses.fr/fr/article/agir-pour-ameliorer-la-qualite-de-l-air-interieur"
     }
   },
   "articles": {
@@ -488,6 +498,10 @@
     "76": [
       "longue-vie",
       "ademe"
+    ],
+    "77": [
+      "ademe-linge",
+      "anses-air-interieur"
     ]
   }
 }
