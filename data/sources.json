@@ -179,6 +179,11 @@
       "label": "ADEME — Respirer un air sain chez soi",
       "desc": "Conseils sur l’aération quotidienne, l’évacuation de l’humidité et l’entretien de la VMC",
       "url": "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/eviter-polluants/respirer-air-sain-chez-soi"
+    },
+    "sdea-fuites": {
+      "label": "SDEA — Détecter les fuites d’eau",
+      "desc": "Conseils pratiques pour repérer une fuite et surveiller son compteur",
+      "url": "https://sdea.fr/index.php/fr/les-services/conseil/halte-aux-fuites"
     }
   },
   "articles": {
@@ -508,6 +513,9 @@
       "ademe-linge",
       "ademe-air-interieur",
       "anses-air-interieur"
+    ],
+    "78": [
+      "sdea-fuites"
     ]
   }
 }
